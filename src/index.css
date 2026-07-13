@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+*{
+    box-sizing: border-box;
+   
+}
+.swiper {
+  --swiper-theme-color: #16140c;
+overflow: auto;
+
+ 
+}
+.my-swiper {
+  --swiper-pagination-bottom: -35px;
+    overflow: visible !important;
+   
+}
+body {
+    font-family: "Yekan", sans-serif;
+}
+
