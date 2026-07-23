@@ -1,9 +1,11 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { overlayColor } from "../consts/const";
+import { getCarpetImage, overlayColor } from "../consts/const";
 import type { cardPropeType } from "../type/type";
 import { faEye, faPlus } from "@fortawesome/free-solid-svg-icons";
 
+
 const Card = ({
+  id,
   price,
   Shoulder,
   pileYarn,
@@ -13,17 +15,22 @@ const Card = ({
   numPic,
   picks,
   onClick,
+ openMobile
+ ,onClockCard
+  
 }: cardPropeType) => {
+
+ const isOpen = openMobile === id;
   return (
-    <div className=" shadow-md/50 shadow-black hover:shadow-3xl rounded w-55 h-75 relative  group cursor-pointer overflow-hidden">
+    <div onClick={onClockCard} className=" shadow-md/50 shadow-black  hover:shadow-3xl rounded lg:w-55 w-45 h-70 relative  group cursor-pointer overflow-hidden">
       <div className="w-full h-full">
         <img
-          src={`/public/img/carpet/${reeds}/${numPic}.jpg`}
-          alt="logo"
-          className="group-hover:scale-107 object-cover scale-100 transition-all duration-500"
+         src={getCarpetImage(reeds, numPic)}
+          alt="فرش زرین نقش کاشان"
+          className={`lg:group-hover:scale-107 ${isOpen && "scale-107 "} object-cover w-full h-full scale-100 transition-all duration-500`}
         />
       </div>
-      <div className=" flex w-40 justify-around items-center h-8 rounded-4xl bg-black/40 backdrop-blur-sm absolute -top-10 group-hover:top-20 transition-all duration-500 left-3">
+      <div className={`${isOpen && "top-20"} flex w-40 justify-around items-center h-8 rounded-4xl bg-black/40 backdrop-blur-sm absolute -top-10  lg:group-hover:top-20 transition-all duration-500 left-3`}>
         <FontAwesomeIcon
           icon={faEye}
           className="text-white hover:scale-100 transition-all scale-80 "
@@ -38,9 +45,12 @@ const Card = ({
       <div
         className={`inset-0 ${overlayColor} absolute pl-2 rounded
     inset-0
-    translate-y-full
-    group-hover:translate-y-45
+     ${isOpen ? "translate-y-40" :"translate-y-full"}
+    
+    
+    lg:group-hover:translate-y-45
     transition-transform
+   
     duration-500`}
       >
         <p className="text-sm">قیمت : {price} تومان</p>

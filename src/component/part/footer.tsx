@@ -17,7 +17,7 @@ const Footer = () => {
       <footer className="w-full h-full grid lg:grid-cols-4 grid-cols-2">
         <div className="  h-full flex flex-col gap-3 p-3">
           <h3 className="text-white font-bold block text-center">
-            فرش زرین نقش
+            فرش زرین نقش کاشان
           </h3>
           <p className="text-right text-gray-400 cursor-text">
             از سال 1391 هنر میراث ایرانی را به خانه‌های شما می‌آوریم. هر فرش،

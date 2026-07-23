@@ -11,6 +11,7 @@ export const productsFu: cardPropeType[] = [
     numPic: 1,
     picks: 2550,
     reeds: "700ac",
+    
   },
   {
     id:2 ,
@@ -22,6 +23,7 @@ export const productsFu: cardPropeType[] = [
     numPic: 2,
     picks: 2550,
     reeds: "700ac",
+    
   },
   {
     id:3,
@@ -33,6 +35,7 @@ export const productsFu: cardPropeType[] = [
     numPic: 3,
     picks: 2550,
     reeds: "700ac",
+    
   },
   {
     id: 4,
@@ -44,6 +47,7 @@ export const productsFu: cardPropeType[] = [
     numPic: 4,
     picks: 2550,
     reeds: "700ac",
+    
   },
   {
     id: 5,
@@ -55,6 +59,7 @@ export const productsFu: cardPropeType[] = [
     numPic: 5,
     picks: 2550,
     reeds: "700ac",
+    
   },
   {
     id: 6,

@@ -27,7 +27,25 @@ export type NumReeds = {
   kind: string;
   discribeColl: string;
 };
+export type Product = {
 
+
+  room: "living" | "bedroom" | "kitchen";
+
+  style: "classic" | "modern" | "neoClassic";
+
+  shape: "rect" | "round" | "oval";
+
+  collection: "luxury" | "jahiziye" | "export";
+
+  color: "navy" | "cream" | "gray";
+
+  isNew: boolean;
+
+  isBestSeller: boolean;
+
+  isReadyToShip: boolean;
+}
 export type cardPropeType = {
   id: number;
   price: string;
@@ -39,6 +57,9 @@ export type cardPropeType = {
   reeds: reeds;
   picks: number;
   onClick?: () => void;
+   openMobile?:number
+   onClockCard?:()=>void;
+  
 };
 export type ProductModal = Pick<cardPropeType, "reeds" | "numPic">;
 
@@ -53,9 +74,18 @@ export type ImgModal = {
   srcImg: string;
   onClose: () => void;
   product?: ProductModal;
+  nameNewProduct:string;
 };
 export type FinalModalProps = ImgModal | ModalProps;
 export type newImg = {
   img: string;
   id?: number;
+  
 };
+export type CategoryType =  {
+  room:string[]
+  color:string[]
+  style:string[]
+  collentios:string[]
+}
+export type CategoryKey = keyof CategoryType

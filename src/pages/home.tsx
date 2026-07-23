@@ -3,7 +3,7 @@ import { Button } from "../component/button";
 import NavHeader from "../component/part/navHeader";
 import Collections from "../component/part/collections";
 import NewProduct from "../component/part/newProduct";
-import { newCarpetAdak, newCarpetBagh, newCarpetkheshtSheyda } from "../consts/newProducts";
+import { newCarpetAdak, newCarpetBagh, newCarpetkheshtsheyda } from "../consts/newProducts";
 import Title from "../component/title";
 import WhayZarrin from "../component/part/whayZarrin";
 import Footer from "../component/part/footer";
@@ -11,8 +11,8 @@ import Footer from "../component/part/footer";
 const Home = () => {
   return (
     <div>
-      <main>
-        <div className=" bg-cover bg-no-repeat bg-[url('../img/other/main.png')] w-full h-200">
+      <main className=" m-0">
+        <div className=" bg-cover bg-no-repeat bg-[url('/src/assets/img/other/main.png')] w-full h-200">
       <h1 className="inline-block ml-auto text-center p-2 text-amber-700 text-5xl sr-only">فرش زرین نقش کاشان</h1>
           <NavHeader />
           <div className="w-full h-30 flex items-center justify-center">
@@ -49,6 +49,7 @@ const Home = () => {
             imgColl={newCarpetBagh}
             diriction={true}
             navigationId="1"
+            nameNewProduct="bageirani"
           />
           <NewProduct describtion="در هنر ایران باستان ، گل ها و گیاهان به عنوان نمادهای مهمی در فرهنگ و باور مردم بودند و در دوره هخامنشیان و ساسانیان در مهماری از نقوش گل بسیار استفاده می کردند. 
 گلها در فرهنگ هخامنشیان نمادهایی از صلح هماهنگی جاودانگی و ارتباط با خدایان بودند . باغ ایرانی که با نام پردیس شناخته میشود پر از گلهای زیباست . مثل همین نقشه خشت شیدا که نمیان گر گلهای زیبای ایرانیست
@@ -59,7 +60,10 @@ const Home = () => {
 گفتار نیک گویید
 کردار نیک ورزید
 
-" imgColl={newCarpetkheshtSheyda} navigationId="3" diriction={false} />
+" imgColl={newCarpetkheshtsheyda} navigationId="3" diriction={false}
+nameNewProduct="kheshtsheyda"
+ />
+
           <br />
           <br />
           <br />
@@ -73,6 +77,7 @@ const Home = () => {
             imgColl={newCarpetAdak}
             diriction={true}
             navigationId="2"
+            nameNewProduct="adak"
           
           />
         </section>

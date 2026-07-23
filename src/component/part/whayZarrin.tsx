@@ -10,7 +10,7 @@ import {
 } from "@tabler/icons-react";
 const WhayZarrin = () => {
   return (
-    <div className="bg-[url('/img/other/whayZarrin.png')] mt-12 relative bg-fixed w-full h-150 lg:h-95">
+    <div className="bg-[url('/src/assets/img/other/whayZarrin.png')] mt-12 relative bg-fixed w-full h-150 lg:h-95">
       <Title title="چرا باید زرین نقش را انتخاب کنیم؟" yellow={true} />
       <div className="grid grid-cols-2 lg:grid-cols-3 gap-6 w-full lg:h-3/4  z-10 text-white absolute left-0 top-20 p-6">
         <div className=" flex flex-col gap-1 items-center">

@@ -20,7 +20,7 @@ const SinglePageProduct = () => {
   return (
     <div>
       <NavHeader />
-      <div className="grid grid-cols-5  mb-5 gap-4">
+      <div className="grid lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6  grid-cols-2 md:grid-cols-3  mb-5 gap-4">
         {product.length>0 ? (
           product.map((k) => (
             <Card {...k} key={k.id} onClick={() => setSelectedProduct(k)} />

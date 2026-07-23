@@ -15,16 +15,16 @@ import "swiper/css/navigation";
 import "swiper/css";
 import "swiper/css/pagination";
 import "swiper/css/effect-fade";
-const NewProduct = ({imgColl,describtion,diriction,navigationId}:{imgColl:newImg[] ,describtion:string,diriction:boolean,navigationId:string}) => {
+const NewProduct = ({imgColl,describtion,diriction,navigationId,nameNewProduct}:{nameNewProduct:string,imgColl:newImg[] ,describtion:string,diriction:boolean,navigationId:string}) => {
   const [selectedProduct, setSelectedProduct] = useState<newImg | null>();
   return (
-    <div className=" flex flex-col items-center  justify-center ">
+    <div className="pr-15 flex flex-col items-center  justify-center ">
     
       <div className={`md:gap-10 flex justify-around ${diriction ? " md:flex-row lg:flex-row":"lg:flex-row-reverse md:flex-row-reverse" } flex-col  w-3/4`}>
         <div className="rounded-2xl shadow-black shadow-2xl w-80 h-100 relative ">
           <FontAwesomeIcon
             icon={faChevronRight}
-            className={`absolute -right-8 top-50 next-btn-${navigationId} cursor-pointer`}
+            className={`absolute lg:-right-8 -right-4 top-50 next-btn-${navigationId} cursor-pointer`}
           />
           <Swiper
             className="my-swiper"
@@ -57,16 +57,16 @@ const NewProduct = ({imgColl,describtion,diriction,navigationId}:{imgColl:newImg
           >
             {imgColl.map((n) => (
               <SwiperSlide key={n.id}>
-                <ImgCard srcImg={n.img} onClick={() => setSelectedProduct(n)} />
+                <ImgCard srcImg={n.img} nameNewProduct={nameNewProduct} onClick={() => setSelectedProduct(n)} />
               </SwiperSlide>
             ))}
           </Swiper>
           <FontAwesomeIcon
             icon={faChevronLeft}
-            className={`absolute -left-8 top-50 prev-btn-${navigationId} cursor-pointer`}
+            className={`absolute lg:-left-8 -left-4  top-50 prev-btn-${navigationId} cursor-pointer`}
           />
         </div>
-        <div className="rounded text-shadow-2xs w-90 h-100 p-2 flex items-center">
+        <div className="rounded justify-center text-shadow-2xs w-90 h-100 p-2 flex items-center">
           <p className="text-justify">
            {describtion}
           </p>
@@ -77,6 +77,7 @@ const NewProduct = ({imgColl,describtion,diriction,navigationId}:{imgColl:newImg
           onlyImg={false}
           onClose={() => setSelectedProduct(null)}
           srcImg={selectedProduct.img}
+          nameNewProduct={nameNewProduct}
         />
       )}
     </div>
